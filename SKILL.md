@@ -1,6 +1,6 @@
 ---
 name: nrp-site-walkthrough
-description: Executable run plan that fingerprints a site (stack, routes, auth shape), registers its pages and named user goals as YAML under .npl/sites/<domain>/, generates one walkthrough script per goal from that registry, executes each walkthrough against the live site with browser automation, and records a per-goal PASS / FALLBACK-USED verdict with evidence — closing with a report whose verdict is ALL-PASS, PASS-WITH-FALLBACKS, or ESCALATED with the quoted failing step. Blocks without named goals. Use to prove visitors can actually accomplish key tasks on a site.
+description: Executable run plan that fingerprints a site (stack, routes, auth shape), registers its pages and named user goals as YAML under .walkthrough/sites/<domain>/, generates one walkthrough script per goal from that registry, executes each walkthrough against the live site with browser automation, and records a per-goal PASS / FALLBACK-USED verdict with evidence — closing with a report whose verdict is ALL-PASS, PASS-WITH-FALLBACKS, or ESCALATED with the quoted failing step. Blocks without named goals. Use to prove visitors can actually accomplish key tasks on a site.
 ---
 
 # nrp-site-walkthrough
@@ -8,7 +8,7 @@ description: Executable run plan that fingerprints a site (stack, routes, auth s
 Proves that users can accomplish the goals that matter on a site — not by hand-driving
 a browser and calling it tested, but by registering those goals as data, generating
 walkthroughs from the registry, and executing each one to an evidence-backed verdict.
-The manifest (`plan.yaml`, `noizu.run-plan/v1`) is normative — this file orients; the
+The manifest (`plan.yaml`, `nrp.run-plan/v1`) is normative — this file orients; the
 runner executes from the manifest.
 
 The plan **promotes the site-walkthrough skill** from reference material into an
@@ -57,7 +57,7 @@ generator workflow becomes m3, and its PASS semantics become m4's verdict rules.
   textual evidence (DOM excerpts) with an explicit note when not — per the
   site-walkthrough skill's screenshot rules.
 - **The registry outlives the run**: everything lands under
-  `.npl/sites/{inputs.site_domain}/` so later runs — and the site-walkthrough skill's
+  `.walkthrough/sites/{inputs.site_domain}/` so later runs — and the site-walkthrough skill's
   retest/diff/heatmap tooling — build on it instead of starting over.
 
 ## Related plans

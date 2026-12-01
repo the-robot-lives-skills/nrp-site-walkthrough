@@ -1,6 +1,6 @@
 # s3 — Generate the walkthrough scripts
 
-For each `goals/<goal-id>.yaml`, generate `.npl/sites/{inputs.site_domain}/walkthroughs/<goal-id>.md`
+For each `goals/<goal-id>.yaml`, generate `.walkthrough/sites/{inputs.site_domain}/walkthroughs/<goal-id>.md`
 — the executable script s4 will drive. This is the site-walkthrough skill's "Walkthrough
 Script Output" format. The generation is mechanical *if* the registry is good: every
 flow step, edge, and selector already exists as data. Do not improvise steps that

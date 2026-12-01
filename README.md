@@ -1,6 +1,6 @@
 # nrp-site-walkthrough
 
-Executable run plan that fingerprints a site (stack, routes, auth shape), registers its pages and named user goals as YAML under .npl/sites/<domain>/, generates one walkthrough script per goal from that registry, executes each walkthrough against the live site with browser automation, and records a per-goal PASS / FALLBACK-USED verdict with evidence — closing with a report whose verdict is ALL-PASS, PASS-WITH-FALLBACKS, or ESCALATED with the quoted failing step.
+Executable run plan that fingerprints a site (stack, routes, auth shape), registers its pages and named user goals as YAML under .walkthrough/sites/<domain>/, generates one walkthrough script per goal from that registry, executes each walkthrough against the live site with browser automation, and records a per-goal PASS / FALLBACK-USED verdict with evidence — closing with a report whose verdict is ALL-PASS, PASS-WITH-FALLBACKS, or ESCALATED with the quoted failing step.
 
 ## Install
 

@@ -59,7 +59,7 @@ Verdict: PASS-WITH-FALLBACKS — 1/2 goals clean PASS; find-pricing works only v
 
 ## Issues ledger
 
-Mirror the Issues Found table into `.npl/sites/{inputs.site_domain}/issues.yaml` per
+Mirror the Issues Found table into `.walkthrough/sites/{inputs.site_domain}/issues.yaml` per
 the site-walkthrough skill's issue-tracker convention (`{id, found, goal, step,
 severity, summary, recommendation, status: open}`) so later runs and retests can diff
 against it.

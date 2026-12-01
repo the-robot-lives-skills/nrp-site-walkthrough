@@ -2,7 +2,7 @@
 # check_goal_registry.sh — goal registry shape validator for nrp-site-walkthrough.
 #
 # Usage: check_goal_registry.sh <goals-dir>
-#   e.g. check_goal_registry.sh .npl/sites/app.example.com/goals
+#   e.g. check_goal_registry.sh .walkthrough/sites/app.example.com/goals
 #
 # Exits 0 iff <goals-dir> holds at least one goals/*.yaml and every file carries:
 #   - a top-level `preconditions:` key

@@ -33,7 +33,7 @@ probing — nothing here mutates the target.
 - Is there a login page? (probe `/login`, `/signin`, `/users/log_in`, or the nav's
   login link).
 - Unauthenticated fetch of an app-route: does it 302 to an SSO provider
-  (Authentik → auth.derobot.is on portfolio domains), a local login page, or 200 with
+  (an Authentik SSO page on SSO-protected domains), a local login page, or 200 with
   a login form?
 - Record: `login_page`, whether auth is OIDC-federated or local, and which routes
   appear gated (this seeds `site.yaml`'s `auth:` block and tells s4 when a goal needs

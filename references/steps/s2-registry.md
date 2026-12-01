@@ -1,7 +1,7 @@
 # s2 — Author the registry
 
 Turn the fingerprint and the named goals into the durable YAML registry under
-`.npl/sites/{inputs.site_domain}/`. This is the site-walkthrough skill's registry
+`.walkthrough/sites/{inputs.site_domain}/`. This is the site-walkthrough skill's registry
 format; when the skill is installed, load it (its `references/page-inventory-guide.md`
 and `goal-flow-patterns.md` carry the depth). This guide restates the
 minimal schema so the step works without it.
@@ -17,7 +17,7 @@ Two rules before anything:
 
 ## Files to author
 
-### `.npl/sites/{inputs.site_domain}/site.yaml`
+### `.walkthrough/sites/{inputs.site_domain}/site.yaml`
 
 ```yaml
 domain: {inputs.site_domain}
@@ -113,7 +113,7 @@ fallback that no human would take fails review at s4.
 ## Validate before done
 
 ```bash
-{plan_root}/bundled/check_goal_registry.sh .npl/sites/{inputs.site_domain}/goals
+{plan_root}/bundled/check_goal_registry.sh .walkthrough/sites/{inputs.site_domain}/goals
 ```
 
 Exit 0 = shape gate passes. If PyYAML is available, additionally

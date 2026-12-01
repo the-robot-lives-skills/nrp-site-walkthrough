@@ -9,10 +9,10 @@ against the live site to a PASS / FALLBACK-USED verdict with proof.
 
 - **`{runs_dir}/site-fingerprint.md`** — the target's stack, routes, and auth shape,
   each section carrying the observations behind its claims.
-- **`.npl/sites/<domain>/site.yaml` + `pages/*.yaml` + `goals/*.yaml`** — the durable
+- **`.walkthrough/sites/<domain>/site.yaml` + `pages/*.yaml` + `goals/*.yaml`** — the durable
   site registry (reused by later runs and by the site-walkthrough skill's
   retest/diff/heatmap tooling).
-- **`.npl/sites/<domain>/walkthroughs/*.md`** — one generated walkthrough script per
+- **`.walkthrough/sites/<domain>/walkthroughs/*.md`** — one generated walkthrough script per
   goal, each citing its registry ids.
 - **`{runs_dir}/executions/<goal>/`** — per-goal `verdict.txt`
   (`VERDICT: PASS|FALLBACK-USED`), `evidence.md` (terminal observations, screenshots
@@ -27,7 +27,7 @@ against the live site to a PASS / FALLBACK-USED verdict with proof.
 | Input | Required | Purpose |
 |---|---|---|
 | `target_url` | yes | base URL of the site under test, no trailing slash |
-| `site_domain` | yes | registry key (the hostname); registry lands under `.npl/sites/<this>/` |
+| `site_domain` | yes | registry key (the hostname); registry lands under `.walkthrough/sites/<this>/` |
 | `goals_list` | yes | comma-separated named goals the run must prove — **the plan blocks without them** |
 | `app_repo` | no (default empty) | app repo checkout, to cross-check routes/selectors against source |
 | `browser_tooling` | no (default harness browser automation) | what executes the walkthroughs; `none` ⇒ textual-evidence mode |
